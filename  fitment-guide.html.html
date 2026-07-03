@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classic Mini Wheel, Tire &amp; Arch Fitment Guide - Rogue Se7ens</title>
+  <meta name="description" content="Interactive wheel, tire and arch fitment guide for the Classic Austin Mini. Find the right combination for your build.">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+<!--
+  Rogue Se7ens - Classic Mini Wheel, Tire & Arch Fitment Guide v4
+  Paste entire block into a Custom Liquid section in Shopify Dawn.
+  No external dependencies. Self-contained CSS + inline SVG diagrams.
+  v4 adds: poke explainer diagram, arch coverage comparison diagram,
+  interactive tire/wheel cross-section diagram with live selector.
+-->
+
+<style>
+#rsf3 *, #rsf3 *::before, #rsf3 *::after { box-sizing: border-box; margin: 0; padding: 0; }
+#rsf3 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px; color: #1a1a1a; line-height: 1.5;
+  max-width: 1140px; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+}
+
+/* -- Header ----------------------------------------------- */
+#rsf3 .rh { border-bottom: 2px solid #1a1a1a; padding-bottom: 1rem; margin-bottom: 2rem; }
+#rsf3 .rh h2 { font-size: 1.625rem; font-weight: 700; letter-spacing: -.02em; margin-bottom: .35rem; }
+#rsf3 .rh p  { font-size: .875rem; color: #555; max-width: 740px; line-height: 1.65; }
+
+/* -- Disclaimer / notice boxes ----------------------------- */
+#rsf3 .notice {
+  border-radius: 0 8px 8px 0; padding: 1rem 1.25rem;
+  margin-bottom: 1.75rem; font-size: .8125rem; line-height: 1.75;
+}
+#rsf3 .notice-warn  { background:#fff8f0; border:1px solid #fbbf77; border-left:4px solid #b45309; color:#44403c; }
+#rsf3 .notice-info  { background:#f0f9ff; border:1px solid #bae6fd; border-left:4px solid #0284c7; color:#0c4a6e; }
+#rsf3 .notice-caution { background:#fefce8; border:1px solid #fde047; border-left:4px solid #ca8a04; color:#3f3000; }
+#rsf3 .notice-guide { background:#f9f8f6; border:1px solid #d1cfca; border-left:4px solid #6b7280; color:#374151; }
+#rsf3 .notice strong { font-weight: 700; }
+#rsf3 .notice ul { margin: .5rem 0 0 1.25rem; }
+#rsf3 .notice li  { margin-bottom: .35rem; }
+
+/* -- Section eyebrow --------------------------------------- */
+#rsf3 .eyebrow {
+  font-size: 10px; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: #888; margin-bottom: .75rem;
+}
+
+/* -- Arch cards -------------------------------------------- */
+#rsf3 .arch-section { margin-bottom: 1.75rem; }
+#rsf3 .arch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+  gap: 10px;
+}
+#rsf3 .arch-card {
+  background: #fff; border: 1px solid #ddd; border-radius: 8px;
+  padding: .875rem .75rem; text-align: center;
+  transition: border-color .15s, box-shadow .15s;
+}
+#rsf3 .arch-card:hover { border-color: #b45309; box-shadow: 0 2px 8px rgba(180,83,9,.1); }
+#rsf3 .arch-card a { text-decoration: none; color: inherit; display: block; }
+#rsf3 .arch-badge {
+  display: inline-block; font-size: 10px; font-weight: 700;
+  letter-spacing: .05em; text-transform: uppercase;
+  padding: 2px 7px; border-radius: 20px; margin-bottom: 6px;
+}
+#rsf3 .ab-street { background:#dbeafe; color:#1e40af; }
+#rsf3 .ab-sport  { background:#dcfce7; color:#166534; }
+#rsf3 .ab-race   { background:#fee2e2; color:#991b1b; }
+#rsf3 .arch-name  { font-size:.8125rem; font-weight:700; color:#1a1a1a; margin-bottom:2px; }
+#rsf3 .arch-sub   { font-size:.6875rem; color:#666; margin-bottom:5px; line-height:1.4; }
+#rsf3 .arch-poke  { font-size:.6875rem; font-weight:700; color:#b45309; }
+#rsf3 .arch-price { font-size:.6875rem; color:#888; margin-top:3px; }
+#rsf3 .arch-shop  {
+  display:inline-block; margin-top:8px; font-size:.6875rem; font-weight:600;
+  color:#b45309; border:1px solid #b45309; border-radius:4px;
+  padding:3px 9px; transition:background .15s, color .15s;
+}
+#rsf3 .arch-card:hover .arch-shop { background:#b45309; color:#fff; }
+
+/* -- Tab strip --------------------------------------------- */
+#rsf3 .tab-strip {
+  display: flex; gap: 0; border-bottom: 2px solid #e5e7eb;
+  margin-bottom: 1.5rem; flex-wrap: wrap;
+}
+#rsf3 .tab-btn {
+  background: none; border: none; border-bottom: 2px solid transparent;
+  margin-bottom: -2px; padding: .625rem 1.125rem;
+  font-size: .8125rem; font-weight: 600; color: #666;
+  cursor: pointer; font-family: inherit; white-space: nowrap;
+  transition: color .15s, border-color .15s;
+}
+#rsf3 .tab-btn:hover { color: #1a1a1a; }
+#rsf3 .tab-btn.active { color: #b45309; border-bottom-color: #b45309; }
+#rsf3 .tab-panel { display: none; }
+#rsf3 .tab-panel.active { display: block; }
+
+/* -- Controls ---------------------------------------------- */
+#rsf3 .controls { display:flex; flex-wrap:wrap; gap:14px; align-items:flex-end; margin-bottom:1.25rem; }
+#rsf3 .ctrl { display:flex; flex-direction:column; gap:4px; }
+#rsf3 .ctrl label {
+  font-size:10px; font-weight:700; letter-spacing:.08em;
+  text-transform:uppercase; color:#666;
+}
+#rsf3 .ctrl select {
+  appearance:none; -webkit-appearance:none;
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23555'/%3E%3C/svg%3E") no-repeat right 10px center;
+  border:1px solid #ccc; border-radius:5px;
+  padding:7px 30px 7px 10px;
+  font-size:.8125rem; color:#1a1a1a; cursor:pointer; min-width:175px; font-family:inherit;
+}
+#rsf3 .ctrl select:focus { outline:2px solid #b45309; outline-offset:1px; border-color:#b45309; }
+#rsf3 .reset-btn {
+  background:none; border:1px solid #ccc; border-radius:5px;
+  padding:7px 14px; font-size:.8125rem; color:#555; cursor:pointer;
+  font-family:inherit; align-self:flex-end;
+  transition:border-color .15s, color .15s;
+}
+#rsf3 .reset-btn:hover { color:#1a1a1a; border-color:#888; }
+
+/* -- Legend ------------------------------------------------ */
+#rsf3 .legend { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:1rem; align-items:center; }
+#rsf3 .leg-item { display:flex; align-items:center; gap:5px; font-size:.75rem; color:#555; }
+#rsf3 .leg-sq { width:10px; height:10px; border-radius:2px; flex-shrink:0; }
+
+/* -- Summary ----------------------------------------------- */
+#rsf3 .summary {
+  font-size:.8125rem; color:#555; background:#f9f8f6;
+  border:1px solid #e5e7eb; border-radius:6px;
+  padding:.75rem 1rem; margin-bottom:1rem; line-height:1.6;
+}
+#rsf3 .summary strong { color:#1a1a1a; }
+
+/* -- Table ------------------------------------------------- */
+#rsf3 .tbl-wrap { width:100%; overflow-x:auto; border:1px solid #e0ddd6; border-radius:8px; }
+#rsf3 table { width:100%; border-collapse:collapse; font-size:.8125rem; }
+#rsf3 thead tr { background:#f5f5f3; border-bottom:1px solid #ddd; }
+#rsf3 th {
+  text-align:left; padding:10px 12px;
+  font-size:.6875rem; font-weight:700; letter-spacing:.06em;
+  text-transform:uppercase; color:#666; white-space:nowrap;
+}
+#rsf3 td { padding:10px 12px; border-bottom:1px solid #eee; vertical-align:middle; }
+#rsf3 tbody tr:last-child td { border-bottom:none; }
+#rsf3 tbody tr:hover td { background:#fafaf9; }
+#rsf3 tbody tr.row-green td { background:#f0faf0; }
+#rsf3 tbody tr.row-green:hover td { background:#e6f7e6; }
+#rsf3 tbody tr.row-amber td { background:#fffbf0; }
+#rsf3 tbody tr.row-amber:hover td { background:#fff4dd; }
+#rsf3 tbody tr.row-red td { background:#fff5f5; }
+#rsf3 tbody tr.row-red:hover td { background:#ffecec; }
+#rsf3 tbody tr.row-custom td { background:#faf5ff; }
+#rsf3 tbody tr.row-custom:hover td { background:#f3e8ff; }
+
+/* -- Badges ------------------------------------------------ */
+#rsf3 .badge { display:inline-block; font-size:.6875rem; font-weight:600; padding:2px 7px; border-radius:4px; white-space:nowrap; }
+#rsf3 .bg  { background:#dcf5dc; color:#166534; }
+#rsf3 .ba  { background:#fef3c7; color:#92400e; }
+#rsf3 .br  { background:#fee2e2; color:#991b1b; }
+#rsf3 .bb  { background:#dbeafe; color:#1e40af; }
+#rsf3 .bpu { background:#f3e8ff; color:#6b21a8; }
+#rsf3 .bgr { background:#f0ede8; color:#44403c; }
+
+/* -- Poke bar ---------------------------------------------- */
+#rsf3 .poke-wrap { display:flex; align-items:center; gap:7px; }
+#rsf3 .poke-track { width:80px; height:6px; background:#e5e7eb; border-radius:3px; overflow:hidden; flex-shrink:0; }
+#rsf3 .poke-fill  { height:100%; border-radius:3px; background:#b45309; }
+#rsf3 .poke-fill-c { height:100%; border-radius:3px; background:#7c3aed; }
+#rsf3 .poke-lbl   { font-size:.75rem; color:#1a1a1a; font-weight:600; white-space:nowrap; }
+#rsf3 .tire-name  { font-weight:700; color:#1a1a1a; }
+#rsf3 .tire-note  { font-size:.6875rem; color:#888; margin-top:2px; }
+#rsf3 .dim        { font-size:.6875rem; color:#888; display:block; margin-top:1px; }
+#rsf3 .spacer-tag { font-size:.6875rem; font-weight:600; color:#6b21a8; margin-top:3px; }
+
+/* -- Custom setup offset table ----------------------------- */
+#rsf3 .offset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px; margin-top: 1rem;
+}
+#rsf3 .offset-card {
+  background:#fff; border:1px solid #ddd; border-radius:8px; padding:1rem;
+}
+#rsf3 .offset-card h4 { font-size:.8125rem; font-weight:700; margin-bottom:.5rem; color:#1a1a1a; }
+#rsf3 .offset-card table { font-size:.75rem; }
+#rsf3 .offset-card th { font-size:.6875rem; padding:5px 8px; }
+#rsf3 .offset-card td { padding:5px 8px; }
+
+/* -- HR ---------------------------------------------------- */
+#rsf3 hr { border:none; border-top:1px solid #e5e7eb; margin:2rem 0; }
+
+/* -- Footnote ---------------------------------------------- */
+#rsf3 .footnote {
+  font-size:.75rem; color:#666; margin-top:1.25rem;
+  padding-top:1rem; border-top:1px solid #e0ddd6; line-height:1.75;
+}
+#rsf3 .footnote strong { color:#1a1a1a; }
+#rsf3 a.rs-link { color:#b45309; text-decoration:none; }
+#rsf3 a.rs-link:hover { text-decoration:underline; }
+
+/* -- Diagrams ---------------------------------------------- */
+#rsf3 .diag-section { margin-bottom: 2rem; }
+#rsf3 .diag-section h3 {
+  font-size: .9375rem; font-weight: 700; color: #1a1a1a;
+  margin-bottom: .35rem; letter-spacing: -.01em;
+}
+#rsf3 .diag-section p {
+  font-size: .8125rem; color: #555; margin-bottom: 1rem; line-height: 1.65;
+}
+#rsf3 .diag-wrap {
+  background: #f9f8f6; border: 1px solid #e0ddd6;
+  border-radius: 10px; padding: 1.25rem;
+  overflow-x: auto;
+}
+#rsf3 .diag-wrap svg { display: block; max-width: 100%; height: auto; }
+#rsf3 .diag-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+#rsf3 .cross-controls {
+  display: flex; flex-wrap: wrap; gap: 12px;
+  margin-bottom: 1rem; align-items: flex-end;
+}
+#rsf3 .cross-controls .ctrl select { min-width: 150px; }
+
+/* -- Mobile ------------------------------------------------ */
+@media(max-width:640px){
+  #rsf3 .controls { flex-direction:column; align-items:stretch; }
+  #rsf3 .ctrl select, #rsf3 .reset-btn { min-width:100%; width:100%; }
+  #rsf3 th:nth-child(4), #rsf3 td:nth-child(4) { display:none; }
+  #rsf3 .arch-grid { grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); }
+  #rsf3 .tab-btn { font-size:.75rem; padding:.5rem .75rem; }
+  #rsf3 .diag-grid { grid-template-columns: 1fr; }
+}
+</style>
+
+<div id="rsf3">
+
+  <!-- -- HEADER ------------------------------------------- -->
+  <div class="rh">
+    <h2>Classic Mini - Wheel, Tire &amp; Arch Fitment Guide</h2>
+    <p>A reference guide for both common OEM-style setups and custom performance builds. Use the arch cards to identify which arches Rogue Se7ens offers, the standard fitment table for proven wheel and tire combinations, and the custom setups section to explore what offset or spacer is needed to run wider rubber under wider arches.</p>
+  </div>
+
+  <!-- -- GUIDE DISCLAIMER --------------------------------- -->
+  <div class="notice notice-guide">
+    <strong>This is a guide, not a guarantee of fitment.</strong> All measurements are calculated from published tire section widths and wheel ET offsets using a standardised reference point. Real-world fitment depends on variables this guide cannot account for: suspension type and condition (rubber cone, Hydrolastic, coilover), ride height, subframe alignment, steering rack position, body seam condition, and individual tyre manufacturer tolerances. Tyre section widths vary by brand even at the same nominal size. Always dry-fit before driving. <strong>Check clearance at full steering lock and at full suspension compression before use on the road or track.</strong> Contact us if you have questions about a specific setup - we're happy to talk through it.
+  </div>
+
+  <!-- ======================================================
+       DIAGRAMS
+  ======================================================= -->
+  <div class="eyebrow">Visual reference diagrams</div>
+
+  <!-- -- Diagram 1: What is poke? - full width ------------- -->
+  <div class="diag-section">
+    <h3>What is "poke"?</h3>
+    <p>Poke is how far the outer tyre face extends beyond the stock body edge, measured in inches. Three scenarios shown below - flush/tucked needs no arch, moderate poke needs an arch to cover it, excessive poke exceeds the arch and requires a wider arch or less offset.</p>
+    <div class="diag-wrap">
+      <svg width="100%" viewBox="0 0 680 420" role="img" xmlns="http://www.w3.org/2000/svg" >
+        <defs>
+          <marker id="parr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+        </defs>
+
+        <!-- header -->
+        <text x="340" y="26" font-size="13" font-weight="600" fill="#1a1a1a" text-anchor="middle">Front view cross-section - poke scenarios</text>
+
+        <!-- legend -->
+        <rect x="68" y="38" width="12" height="10" rx="2" fill="#1D9E75" opacity="0.25" stroke="#1D9E75" stroke-width="1.5"/>
+        <text x="86" y="48" font-size="11" fill="#555">Body / wing panel</text>
+        <rect x="196" y="38" width="12" height="10" rx="2" fill="#444" opacity="0.75"/>
+        <text x="214" y="48" font-size="11" fill="#555">Tyre</text>
+        <rect x="268" y="38" width="12" height="10" rx="2" fill="#B5D4F4" opacity="0.6" stroke="#185FA5" stroke-width="1"/>
+        <text x="286" y="48" font-size="11" fill="#555">Rim</text>
+        <line x1="348" y1="43" x2="366" y2="43" stroke="#BA7517" stroke-width="2" stroke-dasharray="5 3"/>
+        <text x="372" y="48" font-size="11" fill="#555">Stock body edge</text>
+        <line x1="488" y1="43" x2="506" y2="43" stroke="#E24B4A" stroke-width="2.5"/>
+        <text x="512" y="48" font-size="11" fill="#555">Poke</text>
+
+        <line x1="60" y1="60" x2="620" y2="60" stroke="#e5e7eb" stroke-width="0.75"/>
+
+        <!-- -- SCENARIO 1: Flush -- -->
+        <text x="132" y="78" font-size="12" font-weight="600" fill="#0F6E56" text-anchor="middle">Flush / tucked</text>
+        <text x="132" y="93" font-size="11" fill="#555" text-anchor="middle">No arch needed</text>
+        <!-- body panel -->
+        <path d="M68,106 L68,320 Q68,334 82,338 L104,341" fill="#1D9E75" opacity="0.15" stroke="#1D9E75" stroke-width="2" fill-rule="evenodd"/>
+        <!-- stock body edge dashed -->
+        <line x1="104" y1="106" x2="104" y2="348" stroke="#BA7517" stroke-width="1.5" stroke-dasharray="5 3"/>
+        <!-- rim -->
+        <rect x="84" y="145" width="46" height="155" rx="6" fill="#B5D4F4" opacity="0.55" stroke="#185FA5" stroke-width="1.5"/>
+        <line x1="84" y1="222" x2="130" y2="222" stroke="#185FA5" stroke-width="1" opacity="0.45"/>
+        <line x1="107" y1="150" x2="107" y2="295" stroke="#185FA5" stroke-width="1" opacity="0.45"/>
+        <circle cx="107" cy="222" r="9" fill="#185FA5" opacity="0.25"/>
+        <!-- tyre - outer face at/behind body edge -->
+        <rect x="64" y="136" width="40" height="174" rx="9" fill="#2a2a2a" opacity="0.72"/>
+        <!-- tyre outer face line - green = good -->
+        <line x1="104" y1="126" x2="104" y2="316" stroke="#0F6E56" stroke-width="2.5"/>
+        <!-- label -->
+        <text x="107" y="122" font-size="10" fill="#0F6E56">Tyre face = body edge (ok)</text>
+        <!-- ground -->
+        <line x1="58" y1="348" x2="196" y2="348" stroke="#e5e7eb" stroke-width="1"/>
+
+        <!-- -- SCENARIO 2: Moderate poke -- -->
+        <text x="338" y="78" font-size="12" font-weight="600" fill="#BA7517" text-anchor="middle">Moderate poke</text>
+        <text x="338" y="93" font-size="11" fill="#555" text-anchor="middle">Arch required to cover tyre</text>
+        <!-- body panel -->
+        <path d="M236,106 L236,320 Q236,334 250,338 L272,341" fill="#1D9E75" opacity="0.15" stroke="#1D9E75" stroke-width="2"/>
+        <!-- stock body edge dashed -->
+        <line x1="272" y1="106" x2="272" y2="348" stroke="#BA7517" stroke-width="1.5" stroke-dasharray="5 3"/>
+        <!-- rim - lower ET, moved outboard -->
+        <rect x="266" y="145" width="58" height="155" rx="6" fill="#B5D4F4" opacity="0.55" stroke="#185FA5" stroke-width="1.5"/>
+        <line x1="266" y1="222" x2="324" y2="222" stroke="#185FA5" stroke-width="1" opacity="0.45"/>
+        <line x1="295" y1="150" x2="295" y2="295" stroke="#185FA5" stroke-width="1" opacity="0.45"/>
+        <circle cx="295" cy="222" r="10" fill="#185FA5" opacity="0.25"/>
+        <!-- tyre - 165mm section -->
+        <rect x="242" y="136" width="84" height="174" rx="9" fill="#2a2a2a" opacity="0.72"/>
+        <!-- tyre outer face -->
+        <line x1="326" y1="126" x2="326" y2="340" stroke="#444" stroke-width="2"/>
+        <!-- poke arrow -->
+        <line x1="272" y1="116" x2="326" y2="116" stroke="#E24B4A" stroke-width="2" marker-start="url(#parr)" marker-end="url(#parr)"/>
+        <rect x="283" y="107" width="36" height="15" rx="3" fill="#FCEBEB"/>
+        <text x="301" y="118" font-size="10" fill="#A32D2D" text-anchor="middle" font-weight="600">poke</text>
+        <!-- arch overlay -->
+        <path d="M252,342 Q244,272 248,192 Q252,145 282,126 Q306,113 330,122 L330,140 Q310,130 286,147 Q260,170 256,218 Q252,284 264,342 Z" fill="#1D9E75" opacity="0.13" stroke="#1D9E75" stroke-width="2" stroke-dasharray="6 4"/>
+        <text x="228" y="208" font-size="10" fill="#0F6E56" text-anchor="end">arch</text>
+        <text x="228" y="222" font-size="10" fill="#0F6E56" text-anchor="end">covers</text>
+        <text x="228" y="236" font-size="10" fill="#0F6E56" text-anchor="end">poke</text>
+        <!-- callouts -->
+        <line x1="272" y1="302" x2="244" y2="328" stroke="#BA7517" stroke-width="0.75" stroke-dasharray="3 2"/>
+        <text x="242" y="340" font-size="10" fill="#BA7517" text-anchor="end">body edge</text>
+        <line x1="326" y1="302" x2="368" y2="328" stroke="#444" stroke-width="0.75" stroke-dasharray="3 2"/>
+        <text x="370" y="335" font-size="10" fill="#444">tyre</text>
+        <text x="370" y="348" font-size="10" fill="#444">outer face</text>
+        <!-- ground -->
+        <line x1="226" y1="348" x2="406" y2="348" stroke="#e5e7eb" stroke-width="1"/>
+
+        <!-- -- SCENARIO 3: Excessive poke -- -->
+        <text x="549" y="78" font-size="12" font-weight="600" fill="#A32D2D" text-anchor="middle">Excessive poke</text>
+        <text x="549" y="93" font-size="11" fill="#555" text-anchor="middle">Tyre exceeds arch - wider arch needed</text>
+        <!-- body panel -->
+        <path d="M450,106 L450,320 Q450,334 464,338 L486,341" fill="#1D9E75" opacity="0.15" stroke="#1D9E75" stroke-width="2"/>
+        <!-- stock body edge dashed -->
+        <line x1="486" y1="106" x2="486" y2="348" stroke="#BA7517" stroke-width="1.5" stroke-dasharray="5 3"/>
+        <!-- rim - very low ET -->
+        <rect x="484" y="145" width="62" height="155" rx="6" fill="#B5D4F4" opacity="0.55" stroke="#185FA5" stroke-width="1.5"/>
+        <line x1="484" y1="222" x2="546" y2="222" stroke="#185FA5" stroke-width="1" opacity="0.45"/>
+        <line x1="515" y1="150" x2="515" y2="295" stroke="#185FA5" stroke-width="1" opacity="0.45"/>
+        <circle cx="515" cy="222" r="10" fill="#185FA5" opacity="0.25"/>
+        <!-- tyre - 175mm section, big poke -->
+        <rect x="456" y="136" width="104" height="174" rx="9" fill="#2a2a2a" opacity="0.72"/>
+        <!-- tyre outer face -->
+        <line x1="560" y1="126" x2="560" y2="340" stroke="#444" stroke-width="2"/>
+        <!-- poke arrow - big, red -->
+        <line x1="486" y1="116" x2="560" y2="116" stroke="#E24B4A" stroke-width="2.5" marker-start="url(#parr)" marker-end="url(#parr)"/>
+        <rect x="502" y="107" width="36" height="15" rx="3" fill="#FCEBEB"/>
+        <text x="520" y="118" font-size="10" fill="#A32D2D" text-anchor="middle" font-weight="600">poke</text>
+        <!-- arch that is too narrow - red dashed -->
+        <path d="M466,342 Q458,272 462,192 Q466,148 494,128 Q516,114 534,122 L534,140 Q518,130 497,148 Q470,172 467,220 Q463,285 476,342 Z" fill="#E24B4A" opacity="0.08" stroke="#E24B4A" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <!-- arch edge label -->
+        <text x="535" y="156" font-size="10" fill="#A32D2D">arch</text>
+        <text x="535" y="170" font-size="10" fill="#A32D2D">edge</text>
+        <!-- X beyond arch -->
+        <text x="554" y="188" font-size="16" fill="#E24B4A">(x)</text>
+        <text x="566" y="208" font-size="10" fill="#A32D2D">tyre beyond</text>
+        <text x="566" y="222" font-size="10" fill="#A32D2D">arch coverage</text>
+        <!-- callouts -->
+        <line x1="486" y1="302" x2="456" y2="330" stroke="#BA7517" stroke-width="0.75" stroke-dasharray="3 2"/>
+        <text x="454" y="342" font-size="10" fill="#BA7517" text-anchor="end">body edge</text>
+        <line x1="560" y1="302" x2="596" y2="326" stroke="#444" stroke-width="0.75" stroke-dasharray="3 2"/>
+        <text x="598" y="338" font-size="10" fill="#444">tyre</text>
+        <text x="598" y="351" font-size="10" fill="#444">outer face</text>
+        <!-- ground -->
+        <line x1="440" y1="348" x2="622" y2="348" stroke="#e5e7eb" stroke-width="1"/>
+
+        <!-- vertical dividers -->
+        <line x1="212" y1="65" x2="212" y2="358" stroke="#e5e7eb" stroke-width="1"/>
+        <line x1="424" y1="65" x2="424" y2="358" stroke="#e5e7eb" stroke-width="1"/>
+
+        <!-- bottom caption -->
+        <text x="340" y="392" font-size="11" fill="#888" text-anchor="middle">Poke = distance the tyre outer face extends beyond the stock body edge - measured in inches from the dashed amber reference line</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- DIAGRAM 2 + 3 side by side: Arch coverage & cross section -->
+  <div class="diag-grid">
+    <div class="diag-section">
+      <h3>Arch coverage comparison</h3>
+      <p>All arches measured from the stock body edge outward. Wider coverage = more poke can be hidden. Race arches require bodywork modification.</p>
+      <div class="diag-wrap">
+        <svg viewBox="0 0 340 260" xmlns="http://www.w3.org/2000/svg" >
+          <defs>
+            <marker id="endarr" markerWidth="5" markerHeight="5" refX="2.5" refY="2.5" orient="auto">
+              <path d="M0,0 L5,2.5 L0,5 Z" fill="#555"/>
+            </marker>
+          </defs>
+
+          <!-- stock body edge baseline -->
+          <line x1="60" y1="20" x2="60" y2="245" stroke="#1a1a1a" stroke-width="2"/>
+          <text x="62" y="16" font-size="8.5" fill="#1a1a1a" font-weight="700">Stock body edge</text>
+
+          <!-- scale: 1 inch = 40px -->
+          <!-- arch data: [name, coverage_inches, color, y_position] -->
+
+          <!-- Row guide lines -->
+          <line x1="55" y1="245" x2="330" y2="245" stroke="#e5e7eb" stroke-width="1"/>
+
+          <!-- Australian 1.25" = 50px -->
+          <rect x="60" y="30" width="50" height="18" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+          <text x="55" y="43" font-size="8" fill="#1e40af" text-anchor="end">Australian</text>
+          <text x="115" y="43" font-size="8" fill="#1e40af" dx="3">1.25"</text>
+
+          <!-- Mini Special 1.5" = 60px -->
+          <rect x="60" y="56" width="60" height="18" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+          <text x="55" y="69" font-size="8" fill="#1e40af" text-anchor="end">Special</text>
+          <text x="125" y="69" font-size="8" fill="#1e40af" dx="3">1.5"</text>
+
+          <!-- Group 2 Narrow 2.0" = 80px -->
+          <rect x="60" y="82" width="80" height="18" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+          <text x="55" y="95" font-size="8" fill="#1e40af" text-anchor="end">G2 Narrow</text>
+          <text x="145" y="95" font-size="8" fill="#1e40af" dx="3">2.0"</text>
+
+          <!-- R7 Sport 2.5" = 100px -->
+          <rect x="60" y="108" width="100" height="18" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+          <text x="55" y="121" font-size="8" fill="#166534" text-anchor="end">R7 Sport</text>
+          <text x="165" y="121" font-size="8" fill="#166534" dx="3">2.5"</text>
+
+          <!-- Group 2 Wide 3.0" = 120px -->
+          <rect x="60" y="134" width="120" height="18" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+          <text x="55" y="147" font-size="8" fill="#166534" text-anchor="end">G2 Wide</text>
+          <text x="185" y="147" font-size="8" fill="#166534" dx="3">3.0"</text>
+
+          <!-- Group 5 3.5" = 140px -->
+          <rect x="60" y="160" width="140" height="18" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+          <text x="55" y="173" font-size="8" fill="#166534" text-anchor="end">Group 5</text>
+          <text x="205" y="173" font-size="8" fill="#166534" dx="3">3.5"</text>
+
+          <!-- Miglia 4.0" = 160px -->
+          <rect x="60" y="186" width="160" height="18" rx="3" fill="#fef3c7" stroke="#fbbf24" stroke-width="1"/>
+          <text x="55" y="199" font-size="8" fill="#92400e" text-anchor="end">Miglia</text>
+          <text x="225" y="199" font-size="8" fill="#92400e" dx="3">4.0"</text>
+
+          <!-- Fortech 4.75" = 190px -->
+          <rect x="60" y="212" width="190" height="18" rx="3" fill="#fee2e2" stroke="#fca5a5" stroke-width="1"/>
+          <text x="55" y="225" font-size="8" fill="#991b1b" text-anchor="end">Fortech</text>
+          <text x="255" y="225" font-size="8" fill="#991b1b" dx="3">4.75"</text>
+
+          <!-- scale bar -->
+          <line x1="60" y1="243" x2="100" y2="243" stroke="#888" stroke-width="1" marker-end="url(#endarr)"/>
+          <line x1="100" y1="243" x2="60" y2="243" stroke="#888" stroke-width="1" marker-end="url(#endarr)"/>
+          <text x="80" y="255" font-size="7.5" fill="#888" text-anchor="middle">= 1 inch</text>
+
+          <!-- Race label -->
+          <text x="255" y="240" font-size="7.5" fill="#991b1b" font-weight="600">(!) fabrication req.</text>
+        </svg>
+      </div>
+    </div>
+
+  </div><!-- /diag-grid -->
+
+  <!-- -- Diagram 3: Interactive tyre/wheel cross-section ---- -->
+  <div class="diag-section" style="margin-bottom:2rem">
+    <h3>Tyre &amp; wheel cross-section</h3>
+    <p>Select a wheel and tyre combination to see a scaled cross-section diagram showing rim width, tyre section width, sidewall height, and how far the assembly extends from the hub face. The dashed line shows the stock body edge reference.</p>
+    <div class="cross-controls">
+      <div class="ctrl">
+        <label for="diag-combo">Wheel &amp; tyre combo</label>
+        <select id="diag-combo" onchange="rsFit.drawCross()">
+          <optgroup label="10 inch">
+            <option value="3.5,10,35,145,80">3.5x10 ET35 / 145-80-10 - Stock narrow</option>
+            <option value="4.5,10,35,145,80">4.5x10 ET35 / 145-80-10 - Cooper S stock</option>
+            <option value="5,10,25,165,70">5x10 ET25 / 165-70-10 - Popular upgrade</option>
+            <option value="6,10,15,165,70">6x10 ET15 / 165-70-10 - Minilite style</option>
+            <option value="7,10,7,165,70">7x10 ET7 / 165-70-10 - Wide 10" race</option>
+          </optgroup>
+          <optgroup label="12 inch">
+            <option value="4.5,12,35,145,70">4.5x12 ET35 / 145-70-12 - Stock 1984+</option>
+            <option value="5.5,12,25,165,60">5.5x12 ET25 / 165-60-12 - A539 ideal</option>
+            <option value="7,12,10,165,60">7x12 ET10 / 165-60-12 - Aggressive</option>
+            <option value="8,12,0,165,60">8x12 ET0 / 165-60-12 - Race</option>
+          </optgroup>
+          <optgroup label="13 inch">
+            <option value="6,13,20,175,50">6x13 ET20 / 175-50-13 - Rover Sportpack OEM</option>
+            <option value="7,13,7,175,50">7x13 ET7 / 175-50-13 - Super Trax</option>
+            <option value="7,13,-7,175,50">7x13 ET-7 / 175-50-13 - Deep dish</option>
+            <option value="8,13,0,175,50">8x13 ET0 / 175-50-13 - Wide 13" race</option>
+            <option value="9,13,-10,175,50">9x13 ET-10 / 175-50-13 - Maximum width</option>
+          </optgroup>
+        </select>
+      </div>
+    </div>
+    <div class="diag-wrap">
+      <canvas id="diag-cross" width="700" height="280" style="max-width:100%;height:auto;display:block"></canvas>
+    </div>
+    <div id="diag-cross-stats" style="display:flex;flex-wrap:wrap;gap:16px;margin-top:.75rem;font-size:.8125rem;color:#555"></div>
+  </div>
+
+  <hr>
+
+  <!-- -- ARCH REFERENCE CARDS ----------------------------- -->
+  <div class="arch-section">
+    <div class="eyebrow">Street &amp; sport arches - bolt-on fitment</div>
+    <div class="arch-grid">
+
+      <div class="arch-card">
+        <a href="/products/mini-special-arches">
+          <span class="arch-badge ab-street">Street</span>
+          <div class="arch-name">Australian</div>
+          <div class="arch-sub">Original OEM fitment on Australian-built Minis</div>
+          <div class="arch-poke">~1.25" coverage</div>
+          <div class="arch-price">Contact for pricing</div>
+          <span class="arch-shop">Enquire &rarr;</span>
+        </a>
+      </div>
+
+      <div class="arch-card">
+        <a href="/products/mini-special-arches">
+          <span class="arch-badge ab-street">Street</span>
+          <div class="arch-name">Mini "Special"</div>
+          <div class="arch-sub">Original Rover Special - narrow OEM style</div>
+          <div class="arch-poke">~1.5" coverage</div>
+          <div class="arch-price">$600</div>
+          <span class="arch-shop">Shop &rarr;</span>
+        </a>
+      </div>
+
+      <div class="arch-card">
+        <a href="/products/group-2-narrow-arches">
+          <span class="arch-badge ab-street">Street</span>
+          <div class="arch-name">Group 2 Narrow</div>
+          <div class="arch-sub">Classic rally style - narrow profile</div>
+          <div class="arch-poke">~2" coverage</div>
+          <div class="arch-price">$600</div>
+          <span class="arch-shop">Shop &rarr;</span>
+        </a>
+      </div>
+
+      <div class="arch-card">
+        <a href="/products/r7-sport-arches-sportpack-style">
+          <span class="arch-badge ab-street">Street</span>
+          <div class="arch-name">R7 Sport</div>
+          <div class="arch-sub">Duplicate of original Rover Sportpack</div>
+          <div class="arch-poke">~2.5" coverage</div>
+          <div class="arch-price">$600</div>
+          <span class="arch-shop">Shop &rarr;</span>
+        </a>
+      </div>
+
+      <div class="arch-card">
+        <a href="/products/group-3-wide-arches">
+          <span class="arch-badge ab-sport">Sport</span>
+          <div class="arch-name">Group 2 Wide</div>
+          <div class="arch-sub">Wide rally profile - popular choice</div>
+          <div class="arch-poke">~3" coverage</div>
+          <div class="arch-price">$600</div>
+          <span class="arch-shop">Shop &rarr;</span>
+        </a>
+      </div>
+
+      <div class="arch-card">
+        <a href="/products/group-5-arches">
+          <span class="arch-badge ab-sport">Sport</span>
+          <div class="arch-name">Group 5</div>
+          <div class="arch-sub">Wide-body GT5 style - aggressive stance</div>
+          <div class="arch-poke">~3.5" coverage</div>
+          <div class="arch-price">$600</div>
+          <span class="arch-shop">Shop &rarr;</span>
+        </a>
+      </div>
+
+      <div class="arch-card">
+        <a href="/products/carbon-fiber-miglia-arches">
+          <span class="arch-badge ab-sport">Sport</span>
+          <div class="arch-name">Miglia</div>
+          <div class="arch-sub">Based on Miglia race series - widest street arch</div>
+          <div class="arch-poke">~4" coverage</div>
+          <div class="arch-price">$650</div>
+          <span class="arch-shop">Shop &rarr;</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Race arches -->
+  <div class="arch-section">
+    <div class="eyebrow">Race arches - fabrication required</div>
+    <div class="arch-grid">
+      <div class="arch-card">
+        <a href="/products/original-fortech-style-bulged-arches">
+          <span class="arch-badge ab-race">Race</span>
+          <div class="arch-name">Original Fortech</div>
+          <div class="arch-sub">Bulged profile - original GT5 race car style</div>
+          <div class="arch-poke">4-5" coverage</div>
+          <div class="arch-price">Contact for pricing</div>
+          <span class="arch-shop">View &rarr;</span>
+        </a>
+      </div>
+      <div class="arch-card">
+        <a href="/products/gt-race-arches-late-fortech">
+          <span class="arch-badge ab-race">Race</span>
+          <div class="arch-name">GT Race - Late Fortech</div>
+          <div class="arch-sub">Late-style Fortech - full race coverage</div>
+          <div class="arch-poke">4-5" coverage</div>
+          <div class="arch-price">$850</div>
+          <span class="arch-shop">Shop &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Race arch notice -->
+  <div class="notice notice-warn">
+    <strong>Race arches (Fortech &amp; Miglia at race spec): fabrication is required.</strong><br>
+    The Fortech-style arches and Miglia arches used at full race width are not bolt-on parts. Fitting these to a Mini involves cutting and reshaping the steel wing to accept the wider arch profile, welding or bonding additional structure where the seam is modified, and in most cases enlarging the front wing opening to clear the tire at full steering lock. The rear arches require similar metalwork - the factory rear seam should not be cut without reinforcement as it provides structural rigidity to the rear quarter. If you are new to bodywork fabrication, have these fitted by an experienced builder.
+  </div>
+
+  <!-- Wide arch requirements -->
+  <div class="notice notice-info">
+    <strong>Running wider arches on a standard Mini - what to know:</strong>
+    <ul>
+      <li><strong>Front wing opening:</strong> Any arch wider than the R7 Sport (2.5") will likely require the front wing opening to be enlarged, especially with 12" and 13" setups. This involves cutting and re-forming the lower front edge of the wing and welding the seam to restore rigidity.</li>
+      <li><strong>Suspension:</strong> Wider tires on lower-offset wheels change the scrub radius and increase bearing load. Stiff, well-maintained suspension limits travel and prevents tire contact under compression. Worn dry rubber cones are particularly vulnerable.</li>
+      <li><strong>Steering lock:</strong> Wide front tires with lower-offset wheels reduce available steering lock. Some builders limit travel with a rack spacer or steering stop - the Rover Sportpack models did this from the factory.</li>
+      <li><strong>Rear arches:</strong> The rear seam is structural. Fitment at the rear is mostly about ensuring the tire doesn't contact the inner arch under load - suspension stiffness and correct ride height matter more than arch width at the rear.</li>
+      <li><strong>Clubman front ends:</strong> The Miglia arch can be trimmed to fit the Clubman front end. Contact us before ordering if your car has a Clubman or extended front end.</li>
+    </ul>
+  </div>
+
+  <hr>
+
+  <!-- -- SCRUB RADIUS / OFFSET NOTICE --------------------- -->
+  <div class="notice notice-caution">
+    <strong>Offset, spacers, and scrub radius - read before going wider:</strong><br>
+    Running lower ET (more positive offset / more outboard) or adding wheel spacers moves the tyre contact patch further from the steering axis. This changes the <strong>scrub radius</strong> - the distance between where the tyre contacts the road and where the steering axis meets the road surface.
+    <ul>
+      <li>The Classic Mini was designed with a specific scrub radius. Changing it noticeably affects steering feel, self-centring, and how the car reacts to road surface changes and braking.</li>
+      <li>A small increase in scrub radius (moving ET from 35 to 15-20) is generally tolerable on a performance build and is what most Minilite-style setups already do.</li>
+      <li>Larger changes - very low or negative ET, or spacers over 25mm - can make steering heavy, create kickback under braking, and increase wear on wheel bearings, driveshaft joints, and steering components.</li>
+      <li>Spacers add load to wheel studs and hub faces. If using spacers, ensure studs are upgraded and spacers are hub-centric and properly torqued. Avoid thin slip-on spacers on a driven axle.</li>
+      <li>On a dedicated race or track car where steering feel and component longevity are managed differently, these compromises may be acceptable. On a street car, keep offset changes moderate.</li>
+    </ul>
+  </div>
+
+  <hr>
+
+  <!-- -- FITMENT MATRIX TABS ------------------------------- -->
+  <div class="eyebrow" style="margin-bottom:.75rem">Fitment matrix</div>
+
+  <div class="tab-strip">
+    <button class="tab-btn active" data-tab="standard">Standard setups</button>
+    <button class="tab-btn" data-tab="custom">Custom &amp; race setups</button>
+    <button class="tab-btn" data-tab="offset">Offset &amp; spacer reference</button>
+  </div>
+
+  <!-- TAB 1: Standard -->
+  <div class="tab-panel active" id="tab-standard">
+    <div class="controls">
+      <div class="ctrl">
+        <label for="rf-dia">Wheel diameter</label>
+        <select id="rf-dia" onchange="rsFit.render()">
+          <option value="all">All diameters</option>
+          <option value="10">10" wheels</option>
+          <option value="12">12" wheels</option>
+          <option value="13">13" wheels</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label for="rf-width">Rim width</label>
+        <select id="rf-width" onchange="rsFit.render()">
+          <option value="all">All widths</option>
+          <option value="3.5">3.5" - stock narrow</option>
+          <option value="4.5">4.5" - stock Cooper S</option>
+          <option value="5">5"</option>
+          <option value="5.5">5.5"</option>
+          <option value="6">6"</option>
+          <option value="6.5">6.5"</option>
+          <option value="7">7"</option>
+          <option value="8">8"</option>
+          <option value="9">9"</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label for="rf-arch">Arch filter</label>
+        <select id="rf-arch" onchange="rsFit.render()">
+          <option value="all">Show all combinations</option>
+          <option value="1.25">Australian (~1.25")</option>
+          <option value="1.5">Mini Special (~1.5")</option>
+          <option value="2.0">Group 2 Narrow (~2")</option>
+          <option value="2.5">R7 Sport / Sportpack (~2.5")</option>
+          <option value="3.0">Group 2 Wide (~3")</option>
+          <option value="3.5">Group 5 (~3.5")</option>
+          <option value="4.0">Miglia (~4")</option>
+          <option value="4.75">Fortech / Race (~4.75")</option>
+        </select>
+      </div>
+      <button class="reset-btn" onclick="rsFit.reset()">Reset filters</button>
+    </div>
+    <div class="legend">
+      <div class="leg-item"><div class="leg-sq" style="background:#dcf5dc;border:1px solid #bbf7bb"></div> Fits selected arch</div>
+      <div class="leg-item"><div class="leg-sq" style="background:#fef3c7;border:1px solid #fde68a"></div> Marginal - verify clearance</div>
+      <div class="leg-item"><div class="leg-sq" style="background:#fee2e2;border:1px solid #fca5a5"></div> Needs a wider arch</div>
+    </div>
+    <div class="summary" id="rf-summary">Loading...</div>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tire size</th>
+            <th>Rim (W &times; Dia / ET)</th>
+            <th>Section width</th>
+            <th>Overall dia.</th>
+            <th>Poke past stock body</th>
+            <th>Arch required</th>
+          </tr>
+        </thead>
+        <tbody id="rf-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TAB 2: Custom / Race -->
+  <div class="tab-panel" id="tab-custom">
+    <div class="notice notice-guide" style="margin-bottom:1.25rem">
+      <strong>Custom and race setups</strong> shown here use lower ET offsets (or equivalent spacers) to push wider tires out under wider arches. These are not stock configurations - they require the front wing opening to be enlarged, suspension to be appropriately set up, and steering lock to be managed. The poke figures shown assume the listed ET; using a spacer on a higher-ET wheel achieves a similar outboard position but with the scrub radius implications described above. Purple rows indicate setups that require spacers or custom wheel offsets beyond what is typically available off the shelf.
+    </div>
+    <div class="legend">
+      <div class="leg-item"><div class="leg-sq" style="background:#f0faf0;border:1px solid #bbf7bb"></div> Workable custom setup</div>
+      <div class="leg-item"><div class="leg-sq" style="background:#faf5ff;border:1px solid #d8b4fe"></div> Requires low / negative ET or spacer</div>
+      <div class="leg-item"><div class="leg-sq" style="background:#fee2e2;border:1px solid #fca5a5"></div> Extreme - race / track only</div>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tire size</th>
+            <th>Rim (W &times; Dia / ET)</th>
+            <th>Section width</th>
+            <th>Overall dia.</th>
+            <th>Poke past stock body</th>
+            <th>Target arch</th>
+          </tr>
+        </thead>
+        <tbody id="rf-tbody-custom"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TAB 3: Offset reference -->
+  <div class="tab-panel" id="tab-offset">
+    <div class="notice notice-guide" style="margin-bottom:1.25rem">
+      <strong>What ET offset means:</strong> ET (from German <em>Einpresstiefe</em>) is the distance in millimetres from the wheel's mounting face to its centreline. A higher ET (e.g. ET35) places the wheel further inboard - the tyre sits more under the car. A lower ET (e.g. ET7 or ET-7) places the tyre further outboard, increasing poke. To achieve a lower effective ET using a standard wheel, add a spacer: a 20mm spacer on an ET35 wheel gives the same outboard position as an ET15 wheel. See the scrub radius caution above before going below ET10 or adding spacers over 20mm on a street car.
+    </div>
+    <div class="offset-grid" id="offset-grid"></div>
+  </div>
+
+  <p class="footnote" style="margin-top:2rem">
+    <strong>How poke is calculated:</strong> Poke is the distance the outer tyre face extends beyond the stock Mini body edge, calculated from each wheel's ET offset and tyre section width, referenced against the stock 4.5"&times;10" ET35 wheel. Tyre section widths vary between manufacturers - a 165mm tyre from one brand may measure wider or narrower than another. Overall diameter figures are calculated from the nominal aspect ratio and may vary. All Rogue Se7ens arches are resin-infused carbon fiber with epoxy resin.
+    <a href="/pages/contact-us" class="rs-link">Contact us</a> with questions about your specific build.
+  </p>
+
+</div><!-- /rsf3 -->
+
+<script>
+(function() {
+  var STOCK_REF_IN = 1.75;
+
+  /* -- Standard combos ------------------------------------ */
+  var std = [
+    // 10"
+    {tire:"145/80-10", dia:10, rimW:3.5, et:35, sec:145, asp:80, note:"Stock pre-1984, Australian OEM"},
+    {tire:"145/80-10", dia:10, rimW:4.5, et:35, sec:145, asp:80, note:"Cooper S / 1275GT stock"},
+    {tire:"165/70-10", dia:10, rimW:5,   et:25, sec:165, asp:70, note:"Popular 10\" performance upgrade"},
+    {tire:"165/70-10", dia:10, rimW:5.5, et:20, sec:165, asp:70, note:"Wider 10\" - more poke"},
+    {tire:"165/70-10", dia:10, rimW:6,   et:15, sec:165, asp:70, note:"Minilite 6x10 style"},
+    {tire:"165/70-10", dia:10, rimW:7,   et:7,  sec:165, asp:70, note:"Wide 10\" - performance / track"},
+    // 12"
+    {tire:"145/70-12", dia:12, rimW:4.5, et:35, sec:145, asp:70, note:"Stock 1984+ narrow"},
+    {tire:"145/70-12", dia:12, rimW:5,   et:30, sec:145, asp:70, note:"Narrow 12 close to stock ET"},
+    {tire:"165/60-12", dia:12, rimW:5,   et:30, sec:165, asp:60, note:"Best all-round 12\" option (A539)"},
+    {tire:"165/60-12", dia:12, rimW:5.5, et:25, sec:165, asp:60, note:"A539 / Falken ideal rim width"},
+    {tire:"165/60-12", dia:12, rimW:6,   et:20, sec:165, asp:60, note:"Wider 12\" stance"},
+    {tire:"165/60-12", dia:12, rimW:7,   et:10, sec:165, asp:60, note:"Aggressive street / track"},
+    {tire:"165/60-12", dia:12, rimW:8,   et:0,  sec:165, asp:60, note:"Race / track only"},
+    // 13"
+    {tire:"175/50-13", dia:13, rimW:5,   et:30, sec:175, asp:50, note:"Narrowest 13\" setup"},
+    {tire:"175/50-13", dia:13, rimW:5.5, et:25, sec:175, asp:50, note:"Good street balance"},
+    {tire:"175/50-13", dia:13, rimW:6,   et:20, sec:175, asp:50, note:"Rover Sportpack OEM size"},
+    {tire:"175/50-13", dia:13, rimW:6.5, et:15, sec:175, asp:50, note:"Performance street"},
+    {tire:"175/50-13", dia:13, rimW:7,   et:7,  sec:175, asp:50, note:"Super Trax ET7"},
+    {tire:"175/50-13", dia:13, rimW:7,   et:-7, sec:175, asp:50, note:"Deep dish / Alleycat ET-7"},
+    {tire:"175/50-13", dia:13, rimW:8,   et:0,  sec:175, asp:50, note:"Wide 13 - race"},
+    {tire:"175/50-13", dia:13, rimW:9,   et:-10,sec:175, asp:50, note:"Maximum width - track only"}
+  ];
+
+  /* -- Custom / race combos ------------------------------- */
+  /* custom flag: 'normal' = workable, 'spacer' = low/neg ET or spacer needed, 'extreme' = race only */
+  var custom = [
+    // 10" with Miglia - race Minis run 10" wheels with Miglia arches
+    {tire:"165/70-10", dia:10, rimW:6,   et:5,  sec:165, asp:70, note:"10\" Miglia race setup - ET5",          arch:"Miglia (4\")",       custom:"spacer"},
+    {tire:"165/70-10", dia:10, rimW:7,   et:0,  sec:165, asp:70, note:"10\" Miglia wide - ET0, front wing mod", arch:"Miglia (4\")",       custom:"spacer"},
+    {tire:"165/70-10", dia:10, rimW:7,   et:-5, sec:165, asp:70, note:"10\" Miglia max - ET-5, race only",      arch:"Fortech (~4.75\")",  custom:"extreme"},
+    // Group 2 Wide with wider rims
+    {tire:"165/60-12", dia:12, rimW:7,   et:5,  sec:165, asp:60, note:"12\" Group 2 Wide aggressive",           arch:"Group 2 Wide (3\")", custom:"spacer"},
+    {tire:"175/50-13", dia:13, rimW:7,   et:5,  sec:175, asp:50, note:"13\" Group 2 Wide - ET5 required",       arch:"Group 2 Wide (3\")", custom:"spacer"},
+    // Sportpack / R7 Sport with wider rims
+    {tire:"165/60-12", dia:12, rimW:6,   et:15, sec:165, asp:60, note:"12\" Sportpack wide rim",                arch:"R7 Sport (2.5\")",   custom:"normal"},
+    {tire:"175/50-13", dia:13, rimW:6.5, et:12, sec:175, asp:50, note:"13\" Sportpack wide rim",                arch:"R7 Sport (2.5\")",   custom:"normal"},
+    // Group 5 setups
+    {tire:"165/60-12", dia:12, rimW:7,   et:8,  sec:165, asp:60, note:"12\" Group 5 - ET8, wing mod needed",    arch:"Group 5 (3.5\")",    custom:"spacer"},
+    {tire:"175/50-13", dia:13, rimW:7,   et:5,  sec:175, asp:50, note:"13\" Group 5 - ET5, wing mod needed",    arch:"Group 5 (3.5\")",    custom:"spacer"},
+    {tire:"175/50-13", dia:13, rimW:8,   et:-5, sec:175, asp:50, note:"13\" Group 5 wide - ET-5, race only",    arch:"Group 5 (3.5\")",    custom:"extreme"},
+    // Miglia with 13"
+    {tire:"175/50-13", dia:13, rimW:7,   et:0,  sec:175, asp:50, note:"13\" Miglia - ET0, front wing mod",      arch:"Miglia (4\")",       custom:"spacer"},
+    {tire:"175/50-13", dia:13, rimW:8,   et:-8, sec:175, asp:50, note:"13\" Miglia wide - ET-8, race build",    arch:"Miglia (4\")",       custom:"extreme"},
+    {tire:"175/50-13", dia:13, rimW:9,   et:-15,sec:175, asp:50, note:"13\" Fortech max - dedicated race car",  arch:"Fortech (~4.75\")",  custom:"extreme"}
+  ];
+
+  /* -- Offset / spacer reference data -------------------- */
+  var offsetRef = [
+    {
+      arch:"Group 2 Wide (~3\")", url:"/products/group-3-wide-arches",
+      setups:[
+        {rim:"5.5x12", tire:"165/60-12", etNeeded:"ET20-25", spacer:"None needed"},
+        {rim:"6x12",   tire:"165/60-12", etNeeded:"ET15-20", spacer:"None / 5mm"},
+        {rim:"7x12",   tire:"165/60-12", etNeeded:"ET5-10",  spacer:"15-20mm on ET25 wheel"},
+        {rim:"6x13",   tire:"175/50-13", etNeeded:"ET15-20", spacer:"None / 5mm"},
+        {rim:"7x13",   tire:"175/50-13", etNeeded:"ET5",     spacer:"20mm on ET25 wheel"}
+      ]
+    },
+    {
+      arch:"R7 Sport / Sportpack (~2.5\")", url:"/products/r7-sport-arches-sportpack-style",
+      setups:[
+        {rim:"5.5x12", tire:"165/60-12", etNeeded:"ET25",    spacer:"None needed"},
+        {rim:"6x12",   tire:"165/60-12", etNeeded:"ET20",    spacer:"None / 5mm"},
+        {rim:"6x13",   tire:"175/50-13", etNeeded:"ET20",    spacer:"None"},
+        {rim:"6.5x13", tire:"175/50-13", etNeeded:"ET12-15", spacer:"None / 5mm"}
+      ]
+    },
+    {
+      arch:"Group 5 (~3.5\")", url:"/products/group-5-arches",
+      setups:[
+        {rim:"6x12",   tire:"165/60-12", etNeeded:"ET10-15", spacer:"10mm on ET25 wheel"},
+        {rim:"7x12",   tire:"165/60-12", etNeeded:"ET5-8",   spacer:"20mm on ET25 wheel"},
+        {rim:"7x13",   tire:"175/50-13", etNeeded:"ET5",     spacer:"20mm on ET25 wheel"},
+        {rim:"8x13",   tire:"175/50-13", etNeeded:"ET-5",    spacer:"Negative ET wheel required"}
+      ]
+    },
+    {
+      arch:"Miglia (~4\")", url:"/products/carbon-fiber-miglia-arches",
+      setups:[
+        {rim:"6x10",   tire:"165/70-10", etNeeded:"ET5",     spacer:"10mm on ET15 wheel"},
+        {rim:"7x10",   tire:"165/70-10", etNeeded:"ET0",     spacer:"20mm on ET15 or low-ET wheel"},
+        {rim:"7x13",   tire:"175/50-13", etNeeded:"ET0",     spacer:"25mm on ET25 wheel"},
+        {rim:"8x13",   tire:"175/50-13", etNeeded:"ET-8",    spacer:"Negative ET wheel required"},
+        {rim:"9x13",   tire:"175/50-13", etNeeded:"ET-15",   spacer:"Negative ET wheel required"}
+      ]
+    }
+  ];
+
+  /* -- Utility -------------------------------------------- */
+  function poke(c) {
+    var rimMM = c.rimW * 25.4;
+    var outerHalf = rimMM / 2 + (c.sec - rimMM * 0.92) / 2;
+    var outerEdge = outerHalf - c.et;
+    return (outerEdge - STOCK_REF_IN * 25.4) / 25.4;
+  }
+  function od(c) {
+    return (c.dia + 2 * (c.sec * c.asp / 100) / 25.4).toFixed(1);
+  }
+  function archLabel(p) {
+    if (p <= 0)    return {t:"Flush - no arch needed",       cls:"bg"};
+    if (p <= 1.25) return {t:"Australian (1.25\")",          cls:"bb"};
+    if (p <= 1.5)  return {t:"Mini Special (1.5\")",         cls:"bb"};
+    if (p <= 2.0)  return {t:"Group 2 Narrow (2\")",         cls:"bb"};
+    if (p <= 2.5)  return {t:"R7 Sport / Sportpack (2.5\")", cls:"bb"};
+    if (p <= 3.0)  return {t:"Group 2 Wide (3\")",           cls:"ba"};
+    if (p <= 3.5)  return {t:"Group 5 (3.5\")",              cls:"ba"};
+    if (p <= 4.0)  return {t:"Miglia (4\")",                 cls:"ba"};
+    if (p <= 4.75) return {t:"Fortech / Race (4.75\")",      cls:"br"};
+    return            {t:"Exceeds all arch coverage",         cls:"br"};
+  }
+  function rowCls(p, cover) {
+    if (cover === "all") return "";
+    var c2 = parseFloat(cover), m = c2 - p;
+    if (m >= 0.25)  return "row-green";
+    if (m >= -0.15) return "row-amber";
+    return "row-red";
+  }
+  function pokeBar(p, fillCls) {
+    if (p <= 0) return '<span class="badge bg">Flush / tucked</span>';
+    var pct = Math.min(100, Math.max(0, p / 4.75 * 100)).toFixed(0);
+    return '<div class="poke-wrap"><div class="poke-track"><div class="' + fillCls + '" style="width:' + pct + '%"></div></div><span class="poke-lbl">' + p.toFixed(2) + '"</span></div>';
+  }
+
+  /* -- Render standard table ------------------------------ */
+  function renderStd() {
+    var dia   = document.getElementById("rf-dia").value;
+    var width = document.getElementById("rf-width").value;
+    var arch  = document.getElementById("rf-arch").value;
+    var tbody = document.getElementById("rf-tbody");
+    tbody.innerHTML = "";
+    var rows = std.filter(function(c) {
+      if (dia   !== "all" && c.dia  !== parseInt(dia))     return false;
+      if (width !== "all" && c.rimW !== parseFloat(width)) return false;
+      return true;
+    });
+    var fits = 0, marg = 0, need = 0;
+    rows.forEach(function(c) {
+      var p  = poke(c);
+      var al = archLabel(p);
+      var rc = rowCls(p, arch);
+      if (arch !== "all") {
+        var cv = parseFloat(arch), m2 = cv - p;
+        if (m2 >= 0.25) fits++; else if (m2 >= -0.15) marg++; else need++;
+      }
+      var tr = document.createElement("tr");
+      if (rc) tr.className = rc;
+      tr.innerHTML =
+        '<td><span class="tire-name">' + c.tire + '</span><div class="tire-note">' + c.note + '</div></td>' +
+        '<td>' + c.rimW + '&times;' + c.dia + '"<span class="dim">ET' + c.et + '</span></td>' +
+        '<td>' + c.sec + 'mm<span class="dim">' + (c.sec/25.4).toFixed(1) + '"</span></td>' +
+        '<td>' + od(c) + '"</td>' +
+        '<td>' + pokeBar(p, "poke-fill") + '</td>' +
+        '<td><span class="badge ' + al.cls + '">' + al.t + '</span></td>';
+      tbody.appendChild(tr);
+    });
+    var archSel = document.getElementById("rf-arch");
+    var archLbl = archSel.options[archSel.selectedIndex].text;
+    var sum = document.getElementById("rf-summary");
+    if (rows.length === 0) {
+      sum.innerHTML = "No combinations match - try widening your filter selection.";
+    } else if (arch !== "all") {
+      sum.innerHTML = "Showing <strong>" + rows.length + " combination" + (rows.length !== 1 ? "s" : "") + "</strong> with <strong>" + archLbl + "</strong>: " +
+        "<strong style='color:#166534'>" + fits + " fit</strong> &nbsp; " +
+        "<strong style='color:#92400e'>" + marg + " marginal</strong> &nbsp; " +
+        "<strong style='color:#991b1b'>" + need + " need a wider arch</strong>.";
+    } else {
+      sum.innerHTML = "Showing <strong>" + rows.length + " combinations</strong>. Select a wheel arch above to highlight what fits.";
+    }
+  }
+
+  /* -- Render custom table -------------------------------- */
+  function renderCustom() {
+    var tbody = document.getElementById("rf-tbody-custom");
+    tbody.innerHTML = "";
+    custom.forEach(function(c) {
+      var p  = poke(c);
+      var rc = c.custom === "extreme" ? "row-red" : c.custom === "spacer" ? "row-custom" : "row-green";
+      var tr = document.createElement("tr");
+      tr.className = rc;
+      var spacerNote = c.custom === "spacer" ? '<div class="spacer-tag">(*) Low/neg ET or spacer</div>' : c.custom === "extreme" ? '<div class="spacer-tag" style="color:#991b1b">(!) Race only</div>' : '';
+      tr.innerHTML =
+        '<td><span class="tire-name">' + c.tire + '</span><div class="tire-note">' + c.note + '</div>' + spacerNote + '</td>' +
+        '<td>' + c.rimW + '&times;' + c.dia + '"<span class="dim">ET' + c.et + '</span></td>' +
+        '<td>' + c.sec + 'mm<span class="dim">' + (c.sec/25.4).toFixed(1) + '"</span></td>' +
+        '<td>' + od(c) + '"</td>' +
+        '<td>' + pokeBar(p, "poke-fill-c") + '</td>' +
+        '<td><span class="badge ' + (c.custom==="extreme"?"br":c.custom==="spacer"?"bpu":"bg") + '">' + c.arch + '</span></td>';
+      tbody.appendChild(tr);
+    });
+  }
+
+  /* -- Render offset grid --------------------------------- */
+  function renderOffsets() {
+    var grid = document.getElementById("offset-grid");
+    grid.innerHTML = "";
+    offsetRef.forEach(function(ar) {
+      var card = document.createElement("div");
+      card.className = "offset-card";
+      var rows = ar.setups.map(function(s) {
+        return '<tr><td>' + s.rim + '</td><td>' + s.tire + '</td><td>' + s.etNeeded + '</td><td>' + s.spacer + '</td></tr>';
+      }).join("");
+      card.innerHTML =
+        '<h4><a href="' + ar.url + '" class="rs-link">' + ar.arch + '</a></h4>' +
+        '<div class="tbl-wrap" style="border-radius:6px"><table>' +
+        '<thead><tr><th>Rim</th><th>Tire</th><th>ET needed</th><th>Spacer equiv.</th></tr></thead>' +
+        '<tbody>' + rows + '</tbody></table></div>';
+      grid.appendChild(card);
+    });
+  }
+
+  /* -- Tab switching -------------------------------------- */
+  window.rsFit = {
+    switchTab: function(id, btn) {
+      document.querySelectorAll("#rsf3 .tab-panel").forEach(function(p) { p.classList.remove("active"); });
+      document.querySelectorAll("#rsf3 .tab-btn").forEach(function(b) { b.classList.remove("active"); });
+      document.getElementById("tab-" + id).classList.add("active");
+      btn.classList.add("active");
+    },
+    render: renderStd,
+    reset: function() {
+      document.getElementById("rf-dia").value   = "all";
+      document.getElementById("rf-width").value = "all";
+      document.getElementById("rf-arch").value  = "all";
+      renderStd();
+    },
+
+    /* -- Cross-section canvas diagram ---------------------- */
+    drawCross: function() {
+      var sel   = document.getElementById("diag-combo");
+      var parts = sel.value.split(",");
+      var rimW  = parseFloat(parts[0]);   // inches
+      var dia   = parseFloat(parts[1]);   // inches
+      var et    = parseFloat(parts[2]);   // mm
+      var sec   = parseFloat(parts[3]);   // mm section width
+      var asp   = parseFloat(parts[4]);   // aspect ratio
+
+      var canvas = document.getElementById("diag-cross");
+      var ctx    = canvas.getContext("2d");
+      var W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+
+      /* -- Derived measurements -- */
+      var rimWmm    = rimW * 25.4;
+      var diaMM     = dia  * 25.4;
+      var sidewallMM = sec * asp / 100;
+      var odMM      = diaMM + 2 * sidewallMM;
+      var outerHalfMM = rimWmm / 2 + (sec - rimWmm * 0.92) / 2;
+      var outerEdgeMM = outerHalfMM - et;                    // from hub face
+      var stockRefMM  = 1.75 * 25.4;                        // stock face-to-edge
+      var pokeMM      = outerEdgeMM - stockRefMM;
+      var pokeIn      = pokeMM / 25.4;
+
+      /* -- Scale: fit in canvas -- */
+      /* We draw from left: hub face, then tyre cross-section extending right */
+      /* Total horizontal span = outerEdgeMM + some margin */
+      var totalSpanMM = Math.max(outerEdgeMM + 20, stockRefMM + 70);
+      var scale = (W * 0.55) / totalSpanMM;   // px per mm
+      var cx    = W * 0.38;                    // hub face X position
+      var cy    = H / 2;                       // centre Y
+
+      var rimHalfPx  = (rimWmm / 2) * scale;
+      var secHalfPx  = (sec / 2) * scale;
+      var swPx       = sidewallMM * scale;
+      var outerEdgePx = outerEdgeMM * scale;
+      var stockRefPx  = stockRefMM * scale;
+
+      /* -- Colour palette -- */
+      var colRim    = "#c8c0b0";
+      var colSpoke  = "#b0a898";
+      var colTyre   = "#222";
+      var colBead   = "#1a1a1a";
+      var colBody   = "#6b7280";
+      var colArch   = "#16a34a";
+      var colPoke   = "#b45309";
+      var colLabel  = "#374151";
+      var colDim    = "#6b7280";
+
+      /* helper: arrow */
+      function arrow(x1,y1,x2,y2,col,lbl,lblSide) {
+        ctx.save();
+        ctx.strokeStyle = col; ctx.fillStyle = col;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.stroke();
+        var ang = Math.atan2(y2-y1,x2-x1);
+        var aLen = 7;
+        [0,1].forEach(function(end){
+          var bx = end ? x2 : x1, by = end ? y2 : y1;
+          var dir = end ? 1 : -1;
+          ctx.beginPath();
+          ctx.moveTo(bx, by);
+          ctx.lineTo(bx - dir*aLen*Math.cos(ang) + aLen*0.4*Math.sin(ang),
+                     by - dir*aLen*Math.sin(ang) - aLen*0.4*Math.cos(ang));
+          ctx.lineTo(bx - dir*aLen*Math.cos(ang) - aLen*0.4*Math.sin(ang),
+                     by - dir*aLen*Math.sin(ang) + aLen*0.4*Math.cos(ang));
+          ctx.closePath(); ctx.fill();
+        });
+        if (lbl) {
+          ctx.font = "bold 10px -apple-system,sans-serif";
+          ctx.textAlign = "center";
+          var mx = (x1+x2)/2, my = (y1+y2)/2;
+          ctx.fillStyle = "#fff";
+          ctx.fillRect(mx-28,my-8,56,14);
+          ctx.fillStyle = col;
+          ctx.fillText(lbl, mx, my+4);
+        }
+        ctx.restore();
+      }
+
+      function dimLine(x1,y,x2,col,lbl) {
+        ctx.save();
+        ctx.strokeStyle = col||colDim; ctx.lineWidth=1;
+        ctx.setLineDash([3,2]);
+        ctx.beginPath(); ctx.moveTo(x1,cy-rimHalfPx-30); ctx.lineTo(x1,y+4); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x2,cy-rimHalfPx-30); ctx.lineTo(x2,y+4); ctx.stroke();
+        ctx.setLineDash([]);
+        arrow(x1,y,x2,y,col||colDim,lbl,null);
+        ctx.restore();
+      }
+
+      /* -- Draw rim barrel -- */
+      ctx.save();
+      ctx.fillStyle   = colRim;
+      ctx.strokeStyle = "#888"; ctx.lineWidth = 1.5;
+      /* rim outer profile */
+      ctx.beginPath();
+      ctx.rect(cx - rimWmm*scale/2,cy - rimHalfPx,rimWmm*scale,rimHalfPx*2);
+      ctx.fill(); ctx.stroke();
+      /* rim barrel highlight */
+      ctx.fillStyle = "rgba(255,255,255,0.25)";
+      ctx.fillRect(cx - rimWmm*scale/2+3, cy - rimHalfPx+3, rimWmm*scale-6, rimHalfPx-4);
+
+      /* spokes suggestion */
+      ctx.strokeStyle = colSpoke; ctx.lineWidth = 1;
+      var angles = [0, 60, 120, 180, 240, 300];
+      angles.forEach(function(a){
+        var rad = a * Math.PI / 180;
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.lineTo(cx + Math.cos(rad)*rimHalfPx*0.85, cy + Math.sin(rad)*rimHalfPx*0.85);
+        ctx.stroke();
+      });
+      /* hub centre circle */
+      ctx.beginPath(); ctx.arc(cx, cy, 8, 0, Math.PI*2);
+      ctx.fillStyle = "#888"; ctx.fill();
+      ctx.restore();
+
+      /* -- Draw tyre cross-section (right side only, full profile shown) -- */
+      /* Tyre sits around the rim - draw as a rounded rect with thick walls */
+      ctx.save();
+      var tyreX     = cx - rimWmm*scale/2 - (sec-rimWmm)*scale*0.08;
+      var tyreW     = sec * scale;
+      var tyreRadOuter = (odMM/2) * scale;
+      var tyreRadInner = (diaMM/2) * scale;
+
+      /* outer tyre shape - elliptical cross section */
+      ctx.strokeStyle = colTyre; ctx.lineWidth = 2.5;
+      ctx.fillStyle   = "rgba(34,34,34,0.12)";
+      /* top arc */
+      ctx.beginPath();
+      ctx.ellipse(cx, cy, tyreW/2, (swPx + rimHalfPx), 0, 0, Math.PI*2);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.ellipse(cx, cy, tyreW/2, (swPx + rimHalfPx), 0, 0, Math.PI*2);
+      ctx.stroke();
+      /* inner cutout (rim) */
+      ctx.fillStyle = "#f9f8f6";
+      ctx.beginPath();
+      ctx.ellipse(cx, cy, rimWmm*scale/2*0.93, rimHalfPx*0.92, 0, 0, Math.PI*2);
+      ctx.fill();
+
+      /* tyre bead lines */
+      ctx.strokeStyle = colBead; ctx.lineWidth = 1; ctx.setLineDash([2,2]);
+      ctx.beginPath(); ctx.ellipse(cx, cy, rimWmm*scale/2, rimHalfPx, 0, 0, Math.PI*2);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.restore();
+
+      /* -- Hub face vertical line -- */
+      ctx.save();
+      ctx.strokeStyle = "#b45309"; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(cx, cy - rimHalfPx - 45); ctx.lineTo(cx, cy + rimHalfPx + 20); ctx.stroke();
+      ctx.font = "bold 9px sans-serif"; ctx.fillStyle = "#b45309"; ctx.textAlign = "center";
+      ctx.fillText("HUB FACE", cx, cy - rimHalfPx - 50);
+      ctx.restore();
+
+      /* -- Stock body edge -- */
+      var stockX = cx + stockRefPx;
+      ctx.save();
+      ctx.strokeStyle = colBody; ctx.lineWidth = 2; ctx.setLineDash([6,3]);
+      ctx.beginPath(); ctx.moveTo(stockX, 15); ctx.lineTo(stockX, H-20); ctx.stroke();
+      ctx.setLineDash([]);
+      /* simplified body panel above */
+      ctx.strokeStyle = colBody; ctx.lineWidth = 3; ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(stockX, 15);
+      ctx.quadraticCurveTo(stockX-20, cy-rimHalfPx-20, stockX-60, cy-rimHalfPx-30);
+      ctx.stroke();
+      ctx.font = "bold 9px sans-serif"; ctx.fillStyle = colBody; ctx.textAlign = "left";
+      ctx.fillText("STOCK", stockX+4, 28);
+      ctx.fillText("BODY EDGE", stockX+4, 39);
+      ctx.restore();
+
+      /* -- Tyre outer face line -- */
+      var outerFaceX = cx + outerEdgePx;
+      ctx.save();
+      ctx.strokeStyle = "#374151"; ctx.lineWidth = 1.5; ctx.setLineDash([3,2]);
+      ctx.beginPath(); ctx.moveTo(outerFaceX, cy - rimHalfPx - 10); ctx.lineTo(outerFaceX, cy + rimHalfPx + 10); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.restore();
+
+      /* -- Poke dimension -- */
+      if (pokeMM > 2) {
+        var arrowY = cy - rimHalfPx - 20;
+        arrow(stockX, arrowY, outerFaceX, arrowY, colPoke,
+              pokeIn > 0 ? pokeIn.toFixed(2)+'"' : "flush", null);
+        ctx.font = "bold 9px sans-serif"; ctx.fillStyle = colPoke; ctx.textAlign = "center";
+        ctx.fillText("POKE", (stockX+outerFaceX)/2, arrowY - 10);
+      } else if (pokeMM <= 0) {
+        ctx.font = "bold 10px sans-serif"; ctx.fillStyle = "#166534"; ctx.textAlign = "center";
+        ctx.fillText("(ok) FLUSH / TUCKED", stockX - 30, cy - rimHalfPx - 25);
+      }
+
+      /* -- Section width dimension -- */
+      var swDimY = cy + rimHalfPx + swPx + 18;
+      var tyreLeft  = cx - tyreW/2;
+      var tyreRight = cx + tyreW/2;
+      arrow(tyreLeft, swDimY, tyreRight, swDimY, colDim, sec+"mm / "+(sec/25.4).toFixed(1)+'"', null);
+      ctx.font = "9px sans-serif"; ctx.fillStyle = colDim; ctx.textAlign = "center";
+      ctx.fillText("SECTION WIDTH", (tyreLeft+tyreRight)/2, swDimY + 14);
+
+      /* -- Rim width dimension -- */
+      var rimLeft  = cx - rimWmm*scale/2;
+      var rimRight = cx + rimWmm*scale/2;
+      var rimDimY  = cy + rimHalfPx + 6;
+      arrow(rimLeft, rimDimY, rimRight, rimDimY, "#888", rimW+'"', null);
+      ctx.font = "9px sans-serif"; ctx.fillStyle = "#888"; ctx.textAlign = "center";
+      ctx.fillText("RIM WIDTH", (rimLeft+rimRight)/2, rimDimY + 14);
+
+      /* -- ET label -- */
+      var etLeft  = cx;
+      var etRight = cx + et*scale;
+      if (Math.abs(et) > 3) {
+        var etDimY = cy + rimHalfPx + 34;
+        arrow(etLeft, etDimY, etLeft + et*scale, etDimY, "#b45309", "ET"+et, null);
+        ctx.font = "9px sans-serif"; ctx.fillStyle = "#b45309"; ctx.textAlign = "center";
+        ctx.fillText("OFFSET (ET)", (etLeft*2 + et*scale)/2, etDimY + 14);
+      }
+
+      /* -- Arch overlay (green arc) -- */
+      var archCovMM = Math.max(pokeMM + 10, 25);  /* suggest minimum arch */
+      var archEdgeX = stockX + archCovMM * scale;
+      ctx.save();
+      ctx.strokeStyle = colArch; ctx.lineWidth = 2; ctx.setLineDash([5,4]);
+      ctx.beginPath();
+      ctx.moveTo(stockX - 15, H - 25);
+      ctx.quadraticCurveTo(stockX - 5, cy - rimHalfPx - swPx - 10, archEdgeX, cy);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      /* arch label */
+      ctx.font = "bold 9px sans-serif"; ctx.fillStyle = colArch;
+      ctx.textAlign = "center";
+      ctx.fillText("ARCH", archEdgeX + 20, cy - 5);
+      ctx.restore();
+
+      /* -- Stats -- */
+      var statsEl = document.getElementById("diag-cross-stats");
+      var archNeeded = pokeIn <= 0 ? "No arch needed (flush)" :
+                       pokeIn <= 1.25 ? "Australian (~1.25\")" :
+                       pokeIn <= 1.5  ? "Mini Special (~1.5\")" :
+                       pokeIn <= 2.0  ? "Group 2 Narrow (~2\")" :
+                       pokeIn <= 2.5  ? "R7 Sport / Sportpack (~2.5\")" :
+                       pokeIn <= 3.0  ? "Group 2 Wide (~3\")" :
+                       pokeIn <= 3.5  ? "Group 5 (~3.5\")" :
+                       pokeIn <= 4.0  ? "Miglia (~4\")" :
+                       pokeIn <= 4.75 ? "Fortech / Race (~4.75\")" : "Exceeds all arch coverage";
+      var archCol = pokeIn <= 0 ? "#166534" : pokeIn <= 2.5 ? "#1e40af" : pokeIn <= 4.0 ? "#92400e" : "#991b1b";
+      statsEl.innerHTML =
+        '<span><strong>Rim:</strong> ' + rimW + '&times;' + dia + '" ET' + et + '</span>' +
+        '<span><strong>Tyre:</strong> ' + sec + '/' + asp + '-' + dia + '</span>' +
+        '<span><strong>Section width:</strong> ' + sec + 'mm (' + (sec/25.4).toFixed(2) + '")</span>' +
+        '<span><strong>Overall diameter:</strong> ' + (diaMM + 2*sidewallMM).toFixed(0) + 'mm (' + ((diaMM + 2*sidewallMM)/25.4).toFixed(1) + '")</span>' +
+        '<span><strong>Poke:</strong> ' + (pokeIn > 0 ? pokeIn.toFixed(2)+'"' : 'flush / tucked') + '</span>' +
+        '<span style="color:' + archCol + '"><strong>Arch needed:</strong> ' + archNeeded + '</span>';
+    }
+  };
+
+  renderStd();
+  renderCustom();
+  renderOffsets();
+
+  // Tab button click handlers (data-tab attribute avoids single-quote-in-attr issues)
+  document.querySelectorAll('#rsf3 .tab-btn[data-tab]').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      rsFit.switchTab(btn.getAttribute('data-tab'), btn);
+    });
+  });
+
+  setTimeout(function(){ rsFit.drawCross(); }, 100);
+})();
+</script>
+
+</body>
+</html>
